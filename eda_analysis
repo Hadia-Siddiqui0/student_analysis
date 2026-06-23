@@ -1,0 +1,21 @@
+1. the dataset id student_analysis consist of 1000 rows and internal features with one added features
+2. i use scipy,pandas,seaborn,matplotlib,numpy
+3. he dataset has information about
+   1000 students including their gender, their parents education level, whether they completed a test preparation course, and their scores in three subjects math, reading and writing
+4. The goal of this analysis is to find patterns and answer some basic questions like: Do girls score better than boys? Does parents education affect scores? Does completing a prep course help?
+5. Reading has the highest mean score (69.17), students performed best in reading overall
+6. Math has the lowest mean score (66.09), math seems to be the hardest subject for students.
+7. Standard deviation is around 15 for all subjects, this means scores are spread out by about 15
+   marks from the average.
+8. I noticed the minimum math score is 0 which is very low. This could be a student who did not attempt the exam. Also the minimum reading score is 17 and writing is 10. These are unusually low scores and could be outliers
+9. Female students scored higher on average (208.71) compared to male students (197.51).The difference is about 11 marks out of 300 which is noticeable. This does not mean all girls are better than all boys
+10. The histogram for gender comparison only shows 2 bars because there are only 2 groups (female and male).A bar chart would actually be better here for just 2 groups. This is something I would improve next time.
+11. tudents whose parents have a Master's Degree scored the highest average (220.80), Students whose parents only completed High School scored the lowest average (189.29)
+12. Students who completed the prep course scored 218 on average vs 195 for those who did not.
+13. The p-value was 1.63e-16 which means 1.63 divided by 10 to the power of 16. This is an extremely tiny
+    number basically zero. Any p-value below 0.05 means the result is statistically significant.
+14. A bell curve shape in the distribution is actually a good sign. It means most students are scoring around the average and extreme scores on both sides are rare.
+15. QR stands for Interquartile Range. It is the range between the 25th and 75th percentile. Anything 1.5 times the IQR below Q1 or above Q3 is flagged as an outlier.
+16. Reading and Writing are very strongly correlated (0.95)
+17. Math is also positively correlated with both reading and writing (0.80-0.82)
+18. Correlation goes from -1 to +1. A value close to +1 means strong positive relationship. A value close to -1 means strong negative relationship. A value close to 0 means no relationship.
